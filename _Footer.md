@@ -1,3 +1,3 @@
 Gecreëerd door: 
 
-* [**@HeinPauwelyn**](https://github.com/HeinPauwelyn)
+* [**@HeinPauwelyn**](https://github.com/HeinPauwelyn) - Student NMCT
