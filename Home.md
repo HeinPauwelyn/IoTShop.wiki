@@ -31,4 +31,6 @@ Zorg ervoor dat gebruikers kunnen registeren. Maak hiervoor gebruik van ASP.NET 
 4. Opvullen test data in de database op basis van Entity Framework Seed()
 5. Opvullen van 2 test gebruiker op basis van de Seed methode
 6. Zelfstandig toepassen van bootstrap template
-
+7. Refactoring van applicatie door introductie service layer
+8. Toevoegen van IoC container Unity
+9. Zelfstandig nieuwe functionaliteit toevoegen
