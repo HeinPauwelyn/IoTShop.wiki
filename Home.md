@@ -34,3 +34,11 @@ Zorg ervoor dat gebruikers kunnen registeren. Maak hiervoor gebruik van ASP.NET 
 7. Refactoring van applicatie door introductie service layer
 8. Toevoegen van IoC container Unity
 9. Zelfstandig nieuwe functionaliteit toevoegen
+
+# Opsplitsing
+
+De volledige opgave is opgesplitst in enkele delen:
+
+* [Deel 1](https://github.com/HeinPauwelyn/IoTShop/wiki/Deel-1)
+* [Deel 2](https://github.com/HeinPauwelyn/IoTShop/wiki/Deel-3)
+* [[Deel 3]]
