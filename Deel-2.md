@@ -1,9 +1,3 @@
-# Doelstellingen:
-
-1. Refactoring van applicatie door introductie service layer
-2. Toevoegen van IoC container Unity
-3. Zelfstandig nieuwe functionaliteit toevoegen
-
 # Uitwerking
 
 ## Stap 1: `GenericRepository<T>`
