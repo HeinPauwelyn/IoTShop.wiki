@@ -20,7 +20,7 @@ Zorg ervoor dat gebruikers kunnen registeren. Maak hiervoor gebruik van ASP.NET 
 - Weergave details van een product
 - Toevoegen van een nieuw project indien je administrator bent.
 
-# Doelstellingen:
+# Doelstellingen
 
 1. Herhaling ASP.NET MVC Semester 3
    1. Controllers
