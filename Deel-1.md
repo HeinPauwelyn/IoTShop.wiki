@@ -1,15 +1,3 @@
-# Doelstellingen:
-
-1. Herhaling ASP.NET MVC Semester 3
-   1. Controllers
-   2. Presentation models
-   3. ASP.NET Identity
-2. Opzetten modellen op basis van een korte project omschrijving
-3. Opzetten van Entity Framework
-4. Opvullen test data in de database op basis van Entity Framework Seed()
-5. Opvullen van 2 test gebruiker op basis van de Seed methode
-6. Zelfstandig toepassen van bootstrap template
-
 # Uitwerking
 
 ## Stap 1: project opzetten
