@@ -6,3 +6,4 @@
    2. [Deel 2](https://github.com/HeinPauwelyn/IoTShop/wiki/Deel-2)
    3. [[Deel 3]]
    4. [[Deel 4]]
+   5. [[Deel 5]]
