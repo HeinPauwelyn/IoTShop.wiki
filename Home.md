@@ -56,3 +56,4 @@ De volledige opgave is opgesplitst in enkele delen:
 * [[Deel 3]]
 * [[Deel 4]]
 * [[Deel 5]]
+* [[Deel 6]]
