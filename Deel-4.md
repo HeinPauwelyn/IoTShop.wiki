@@ -1,8 +1,3 @@
-1. Herhaling ASP.NET MVC Semester 3
-2. Opzetten Azure API Management
-3. Publishing van applicaties op Azure Websites
-4. Opspliten van applicaties
-
 # Doelstelling
 
 We gaan onze webshop uitbreiden met een aantal API’s. Het is de bedoeling dat je eerst de API’s maakt en daarna deze gaat beheren via Azure API Management.
