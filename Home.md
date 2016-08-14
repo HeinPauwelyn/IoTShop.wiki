@@ -11,15 +11,6 @@ Voor het gebruik van de webshop worden 2 rollen voorzien:
 - Administrator
 - Customer
 
-Zorg ervoor dat gebruikers kunnen registeren. Maak hiervoor gebruik van ASP.NET Identity. Dit zit standaard in het ASP.NET MVC project. Verder is het de bedoeling om deze les volgende functionaliteit te implementeren:
-
-- Models
-- Context + Repositories
-- `Seed()`
-- Weergave van een catalogus met alle producten
-- Weergave details van een product
-- Toevoegen van een nieuw project indien je administrator bent.
-
 # Doelstellingen
 
 1. Herhaling ASP.NET MVC Semester 3
