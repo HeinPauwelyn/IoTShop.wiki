@@ -34,6 +34,11 @@ Zorg ervoor dat gebruikers kunnen registeren. Maak hiervoor gebruik van ASP.NET 
 7. Refactoring van applicatie door introductie service layer
 8. Toevoegen van IoC container Unity
 9. Zelfstandig nieuwe functionaliteit toevoegen
+10. Opzetten van SQL Azure database
+11. Publishing van applicatie op Azure Websites
+12. Remote debuggen van applicaties op Azure Websites (zoveel mogelijk zelfstandig)
+13. Applicatie toevoegen aan Visual Studio Online
+14. Koppelen van source control aan Azure Website (zoveel mogelijk zelfstandig)
 
 # Opsplitsing
 
