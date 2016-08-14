@@ -1,11 +1,3 @@
-<!--Doelstellingen:
-1. Herhaling ASP.NET MVC Semester 3
-2. Opzetten van SQL Azure database
-3. Publishing van applicatie op Azure Websites
-4. Remote debuggen van applicaties op Azure Websites (zoveel mogelijk zelfstandig)
-5. Applicatie toevoegen aan Visual Studio Online
-6. Koppelen van source control aan Azure Website (zoveel mogelijk zelfstandig)-->
-
 # Omschrijving
 
 Deze les draait minder rond programmeren maar vooral rond het opzetten en configureren van een toepassing op Azure Websites. Er zitten ook 2 tal stappen in waar het de bedoeling is dat u zelf wat zoekwerk verricht.
