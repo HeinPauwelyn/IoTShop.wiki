@@ -39,6 +39,13 @@ Zorg ervoor dat gebruikers kunnen registeren. Maak hiervoor gebruik van ASP.NET 
 12. Remote debuggen van applicaties op Azure Websites (zoveel mogelijk zelfstandig)
 13. Applicatie toevoegen aan Visual Studio Online
 14. Koppelen van source control aan Azure Website (zoveel mogelijk zelfstandig)
+15. Opzetten Azure API Management
+16. Publishing van applicaties op Azure Websites
+17. Opspliten van applicaties
+18. Opladen van afbeeldingen naar Azure Blob Storage
+19. Opzetten van Azure Message Queues
+20. Opzetten van Azure WebJobs
+21. Zelfstandig opzoeken hoe je de verschillende Azure technologie moet gebruiken
 
 # Opsplitsing
 
@@ -48,3 +55,4 @@ De volledige opgave is opgesplitst in enkele delen:
 * [Deel 2](https://github.com/HeinPauwelyn/IoTShop/wiki/Deel-3)
 * [[Deel 3]]
 * [[Deel 4]]
+* [[Deel 5]]
