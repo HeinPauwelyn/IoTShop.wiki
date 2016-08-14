@@ -20,7 +20,6 @@ Zorg ervoor dat gebruikers kunnen registeren. Maak hiervoor gebruik van ASP.NET 
 - Weergave details van een product
 - Toevoegen van een nieuw project indien je administrator bent.
 
-
 # Doelstellingen
 
 1. Herhaling ASP.NET MVC Semester 3
@@ -44,6 +43,9 @@ Zorg ervoor dat gebruikers kunnen registeren. Maak hiervoor gebruik van ASP.NET 
 19. Opzetten van Azure Message Queues
 20. Opzetten van Azure WebJobs
 21. Zelfstandig opzoeken hoe je de verschillende Azure technologie moet gebruiken
+
+Het is de bedoeling dat we deze oefening enkele weken gebruiken tijdens de lessen. Werk indien nodig deze oefening thuis verder af! Herhaal op basis van de theorie en commentarieer je eigen moeilijkheden. Vergist u niet, dit is GEEN gemakkelijk labo. U zal meer en meer zelf moeten opzoeken en uitproberen.
+
 
 # Opsplitsing
 
