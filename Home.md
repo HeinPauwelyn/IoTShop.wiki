@@ -47,3 +47,4 @@ De volledige opgave is opgesplitst in enkele delen:
 * [Deel 1](https://github.com/HeinPauwelyn/IoTShop/wiki/Deel-1)
 * [Deel 2](https://github.com/HeinPauwelyn/IoTShop/wiki/Deel-3)
 * [[Deel 3]]
+* [[Deel 4]]
