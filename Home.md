@@ -57,3 +57,7 @@ De volledige opgave is opgesplitst in enkele delen:
 * [[Deel 4]]
 * [[Deel 5]]
 * [[Deel 6]]
+
+# Opmerking :warning: 
+
+Database is offline!
